@@ -24,7 +24,7 @@ mult = [1.0]*9                        # individual speed multiplier
 # The orbital plane is tilted about 60 degrees to the galactic plane
 U = np.array([1.0, 0, 0]); V = np.array([0, 0.5, 0.866])
 GO = np.array([0, 1.0, 0])            # direction of the Sun's travel
-DRIFT = 110                           # travel speed (not to scale)
+DRIFT = 110                           # travel speed (not to scale).
 
 rng = np.random.default_rng(1)
 stars = rng.uniform(-900, 900, (1600, 3))
