@@ -213,7 +213,7 @@ while running:
                 pygame.draw.circle(screen, (190,190,195), project(m)[0], max(2, r//4))
             hits.append((i, q, r))
             text(P[i][0], q[0]+r+5, q[1]+r*0.4)
-        hits.reverse()                            # nearest object wins the click
+        hits.reverse() # nearest object wins the click
 
         name, au, yr, _, _, col, moons, day, note = P[sel]
         panel = pygame.Surface((300, 225), pygame.SRCALPHA); panel.fill((12,18,38,210))
